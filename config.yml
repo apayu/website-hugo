@@ -143,6 +143,10 @@ languages:
     languageCode: zh-TW
     languageDirection: ltr
     languageName: 中文
+    params:
+      homeInfoParams:
+        Title: "還有人在寫 Blog 嗎？"
+        Content: ""
     # params:
     #   subtitle: Referenz, Tutorials und Erklärungen
     # title: Projekt Dokumentation
@@ -153,6 +157,10 @@ languages:
     languageCode: en-US
     languageDirection: ltr
     languageName: English
+    params:
+      homeInfoParams:
+        Title: "Does anyone still write blogs?"
+        Content: ""
     # params:
     #   subtitle: Reference, Tutorials, and Explanations
     # title: Project Documentation
