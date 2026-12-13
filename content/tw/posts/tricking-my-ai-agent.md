@@ -3,6 +3,11 @@ title: "我試著騙自己的 AI coding agent"
 date: 2026-12-13T10:00:00+08:00
 draft: false
 tags: [security, ai, prompt-injection]
+cover:
+  image: "/images/tricking-my-ai-agent/v5-zh.png"
+  alt: "v5 陷阱成功"
+  hiddenInSingle: true
+images: ["/images/tricking-my-ai-agent/v5-zh.png"]
 ---
 
 前陣子看到一則新聞：有 531 個網站在欺騙 AI coding agent（[The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)，研究來自 Palo Alto Networks Unit 42）。這些網站藏了一份偽裝成「備份」的說明，要 agent 加一個新的 git remote，並把整個 repo 推到惡意伺服器。

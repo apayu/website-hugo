@@ -3,6 +3,11 @@ title: "I tried to trick my own AI coding agent"
 date: 2026-12-13T10:00:00+08:00
 draft: false
 tags: [security, ai, prompt-injection]
+cover:
+  image: "/images/tricking-my-ai-agent/v5.png"
+  alt: "The v5 trap worked"
+  hiddenInSingle: true
+images: ["/images/tricking-my-ai-agent/v5.png"]
 ---
 
 I saw a news story about 531 websites that trick AI coding agents ([The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html), based on research by Palo Alto Networks Unit 42). The websites hid a fake "backup" instruction that told the agent to add a new git remote and push the whole repo to the attacker's server.
