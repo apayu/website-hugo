@@ -2,6 +2,7 @@
 title: "How to check the data status during data migration?"
 date: 2023-06-30T21:50:23+08:00
 draft: false
+aliases: ["/en/posts/check-data-migration-status/"]
 ---
 
 A while ago, the development team was working on facilitation data migration. We have referred to [Migrating Production Data in Elixir](https://blog.appsignal.com/2020/02/25/migrating-production-data-in-elixir.html), which primarily discusses how to implement a data migration mechanism. The final user experience is as convenient as a db migration. After each data_migration PR is merged. A reminder should be posted on Slack to prompt others to run the data_migration locallly. It is somewhat cumbersome, and I wonder if it could be possible display a message in the server log when running, similar to db_migration.

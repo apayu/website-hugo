@@ -1,4 +1,4 @@
-defaultContentLanguage: tw
+defaultContentLanguage: en
 baseURL: "https://yuapa.com/"
 title: "apa blog"
 paginate: 5
@@ -18,7 +18,7 @@ minify:
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: "apa blog"
-  description: "紀錄開發心得，生活分享"
+  description: "Notes on software development and life"
   keywords: [Blog, Elixir, Phoenix, Ecto]
   author: Me
   # author: ["Me", "You"] # multiple authors
@@ -137,20 +137,6 @@ markup:
     style: "monokai"
 
 languages:
-  tw:
-    contentDir: content/tw
-    disabled: false
-    languageCode: zh-TW
-    languageDirection: ltr
-    languageName: 中文
-    params:
-      homeInfoParams:
-        Title: "還有人在寫 Blog 嗎？"
-        Content: ""
-    # params:
-    #   subtitle: Referenz, Tutorials und Erklärungen
-    # title: Projekt Dokumentation
-    weight: 1
   en:
     contentDir: content/en
     disabled: false
@@ -164,4 +150,4 @@ languages:
     # params:
     #   subtitle: Reference, Tutorials, and Explanations
     # title: Project Documentation
-    weight: 2
+    weight: 1

@@ -2,6 +2,7 @@
 title: "I tried to trick my own AI coding agent"
 date: 2026-12-13T10:00:00+08:00
 draft: false
+aliases: ["/en/posts/tricking-my-ai-agent/"]
 tags: [security, ai, prompt-injection]
 cover:
   image: "/images/tricking-my-ai-agent/v5.png"
